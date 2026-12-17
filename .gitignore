@@ -1,0 +1,10 @@
+.features/
+__pycache__/
+*.py[cod]
+.env/
+.venv/
+confusion.png
+Animals-10.zip
+train.xlsx
+val.xlsx
+test.xlsx
