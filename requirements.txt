@@ -1,0 +1,12 @@
+# Python 3.12; CPU-only wheels (x86-64 Linux / Windows)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+timm==1.0.22
+numpy==2.3.5
+Pillow==13.0.0
+openpyxl==3.1.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
+huggingface-hub==0.35.3
+scipy==1.17.0
